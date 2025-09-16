@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Hub - Learnova</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"><a href="index.html">Learnova</a></div>
+      <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="student-hub.html" class="active">Student Hub</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signin.html" id="signin-link">Sign In</a></li>
+        <li><a href="#" id="signout-link" style="display:none;">Sign Out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Hub -->
+  <main class="hub-container">
+    <!-- Chatbot Section -->
+    <section class="chatbot-section">
+      <h2>🤖 AI Chatbot Assistant</h2>
+      <div id="chat-window" class="chat-window"></div>
+      <form id="chat-form" class="chat-form">
+        <input type="text" id="chat-input" placeholder="Ask me anything..." required>
+        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+      </form>
+    </section>
+
+    <!-- Doubt Exchange Section -->
+    <section class="doubt-section">
+      <h2>💬 Doubt Exchange</h2>
+      <form id="doubt-form" class="doubt-form">
+        <input type="text" id="doubt-input" placeholder="Post your doubt..." required>
+        <button type="submit"><i class="fas fa-plus"></i> Add Doubt</button>
+      </form>
+      <div id="doubt-list" class="doubt-list"></div>
+    </section>
+  </main>
+</body>
+</html>
